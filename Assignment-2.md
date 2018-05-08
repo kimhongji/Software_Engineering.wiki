@@ -9,7 +9,7 @@ Home
 
 ## 사용 헤더
 
-<prev><code>
+<code>
 #include <stdio.h>
 
 #include <sys/types.h>  
@@ -19,7 +19,7 @@ Home
 #include <unistd.h>  
 
 #include <time.h>  
-</code></prev>
+</code>
 
 ## 사용 함수 명
 
