@@ -9,17 +9,13 @@ Home
 
 ## 사용 헤더
 
-<code>
+```C
 #include <stdio.h>
-
 #include <sys/types.h>  
-
 #include <sys/stat.h>  
-
 #include <unistd.h>  
-
 #include <time.h>  
-</code>
+```
 
 ## 사용 함수 명
 
